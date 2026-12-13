@@ -109,6 +109,8 @@ html { scroll-snap-type: y mandatory; scroll-padding-top: var(--nav-h); }
 .foot .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: end; }
 .foot img { height: 96px; width: auto; }
 .foot p { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.foot p a { color: var(--color-ink-2); text-decoration: underline; text-decoration-color: var(--color-rule); text-underline-offset: 3px; }
+.foot p a:hover { color: var(--color-ink); text-decoration-color: var(--color-accent); }
 .foot nav { display: flex; flex-wrap: wrap; gap: var(--space-lg); justify-content: flex-end; font-size: var(--text-sm); }
 .foot nav a { color: var(--color-ink-2); }
 .foot nav a:hover { color: var(--color-ink); text-decoration-color: var(--color-accent); }
